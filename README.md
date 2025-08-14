@@ -1,1 +1,1 @@
-# app
+If you’re running your own business, it’s totally normal to start thinking about expanding and scaling at some point. Before you start promoting your business, it’s important to make sure there aren’t any issues or details that could get in the way and ruin all the future investments. That’s why I recommend learning more about ux audit [https://www.lazarev.agency/services/ux-audit](https://www.lazarev.agency/services/ux-audit). Good ui/ux specialists can analyze everything and professionally evaluate all the touchpoints your users have with the product.
